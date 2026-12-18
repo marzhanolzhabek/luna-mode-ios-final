@@ -1,0 +1,47 @@
+name: luna_mode_final
+description: A fashion shopping demo for the mobile development final.
+publish_to: 'none'
+version: 1.0.0+1
+environment:
+  sdk: '>=3.12.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.2
+  http: ^1.2.2
+  shared_preferences: ^2.3.5
+  flutter_secure_storage: ^9.2.4
+  app_links: ^6.4.1
+  pdf: ^3.11.3
+  file_saver: ^0.7.0
+  url_launcher: ^6.3.2
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_native_splash: ^2.4.4
+  flutter_launcher_icons: ^0.14.3
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/brand.png
+    - assets/hero.jpg
+    - assets/DejaVuSans.ttf
+    - assets/DejaVuSans-Bold.ttf
+flutter_native_splash:
+  color: '#F8F3EC'
+  image: assets/splash.png
+  color_dark: '#19171C'
+  image_dark: assets/splash_dark.png
+  android_12:
+    color: '#F8F3EC'
+    image: assets/splash.png
+    color_dark: '#19171C'
+    image_dark: assets/splash_dark.png
+  web: false
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/brand.png
+  remove_alpha_ios: true
+  min_sdk_android: 23
